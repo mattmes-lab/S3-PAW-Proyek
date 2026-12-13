@@ -1,4 +1,4 @@
-@extends('app')
+@extends('app') // pindahan penting
 
 @section('content')
     <h3>Tambah Armada</h3>

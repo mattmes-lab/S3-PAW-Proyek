@@ -24,3 +24,7 @@ Route::middleware('auth')->group(function () {
     // semua yang sudah login: lihat daftar
     Route::get('/armada', [ArmadaController::class, 'index'])->name('armada.index');
 });
+// Endpoint API untuk praktikum deployment
+Route::get('/api/armada', function () {
+    return \App\Models\Armada::all();
+});
